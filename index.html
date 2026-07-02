@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>QuickCutz Lawn Care</title>
+<title>SwiftCut Lawn Care</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 
@@ -13,25 +13,6 @@ body {
   font-family:Inter, sans-serif;
   background:#f6f8fc;
   color:#0f172a;
-}
-
-/* HEADER */
-header {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:18px 28px;
-  background:white;
-  border-bottom:1px solid #e5e7eb;
-}
-
-.call-btn {
-  background:#22c55e;
-  padding:10px 14px;
-  border-radius:10px;
-  font-weight:800;
-  color:black;
-  text-decoration:none;
 }
 
 /* HERO */
@@ -78,7 +59,7 @@ header {
   margin-bottom:10px;
 }
 
-/* PRICE */
+/* SELECT */
 select {
   width:100%;
   padding:12px;
@@ -87,6 +68,7 @@ select {
   border:1px solid #e5e7eb;
 }
 
+/* PRICE */
 .price {
   font-size:26px;
   font-weight:900;
@@ -153,50 +135,69 @@ footer {
 
 <body>
 
-<header>
+<!-- HEADER -->
+<header style="
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 28px;
+  background:white;
+  border-bottom:1px solid #e5e7eb;
+">
 
-  <!-- ANIMATED LOGO -->
-  <svg viewBox="0 0 900 300" width="140">
+  <div style="display:flex; align-items:center; gap:14px;">
 
-    <style>
-      .stripe {
-        animation: trail 0.8s linear infinite;
-        opacity: 0;
-      }
-      .stripe2 { animation-delay: 0.15s; }
-      .stripe3 { animation-delay: 0.3s; }
-      .stripe4 { animation-delay: 0.45s; }
+    <!-- LOGO ICON (mower) -->
+    <svg viewBox="0 0 500 200" width="110">
 
-      @keyframes trail {
-        0% { transform: translateX(0px); opacity:0; }
-        20% { opacity:1; }
-        100% { transform: translateX(-50px); opacity:0; }
-      }
-    </style>
+      <!-- SPEED STRIPES -->
+      <line x1="10" y1="85" x2="70" y2="85" stroke="#bbf7d0" stroke-width="5" stroke-linecap="round"/>
+      <line x1="5" y1="105" x2="80" y2="105" stroke="#22c55e" stroke-width="8" stroke-linecap="round"/>
+      <line x1="15" y1="125" x2="65" y2="125" stroke="#16a34a" stroke-width="6" stroke-linecap="round"/>
 
-    <!-- STRIPES -->
-    <line class="stripe" x1="200" y1="125" x2="350" y2="125" stroke="#bbf7d0" stroke-width="5"/>
-    <line class="stripe stripe2" x1="190" y1="150" x2="340" y2="150" stroke="#22c55e" stroke-width="10"/>
-    <line class="stripe stripe3" x1="180" y1="175" x2="330" y2="175" stroke="#16a34a" stroke-width="8"/>
-    <line class="stripe stripe4" x1="210" y1="200" x2="360" y2="200" stroke="#22c55e" stroke-width="6"/>
+      <!-- MOWER -->
+      <rect x="90" y="70" width="140" height="55" rx="12" fill="#22c55e"/>
 
-    <!-- MOWER -->
-    <rect x="250" y="120" width="200" height="70" rx="18" fill="#22c55e"/>
-    <rect x="310" y="85" width="80" height="40" rx="10" fill="#16a34a"/>
-    <path d="M340 85 L260 35" stroke="#0f172a" stroke-width="8"/>
-    <circle cx="280" cy="210" r="34" fill="#0f172a" stroke="#22c55e" stroke-width="6"/>
-    <circle cx="430" cy="210" r="30" fill="#0f172a" stroke="#22c55e" stroke-width="6"/>
+      <!-- ENGINE -->
+      <rect x="130" y="50" width="55" height="28" rx="6" fill="#16a34a"/>
 
-  </svg>
+      <!-- HANDLE -->
+      <path d="M150 50 L110 15" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
 
-  <a class="call-btn" href="tel:2623436871">Call Now</a>
+      <!-- WHEELS -->
+      <circle cx="120" cy="140" r="18" fill="#0f172a" stroke="#22c55e" stroke-width="4"/>
+      <circle cx="200" cy="140" r="20" fill="#0f172a" stroke="#22c55e" stroke-width="4"/>
+
+    </svg>
+
+    <!-- WORDMARK -->
+    <div style="line-height:1;">
+      <div style="font-size:28px;font-weight:900;font-family:Arial Black;">
+        Swift<span style="color:#16a34a;">Cut</span>
+      </div>
+      <div style="font-size:12px;color:#64748b;">
+        Lawn Care
+      </div>
+    </div>
+
+  </div>
+
+  <a href="tel:2623436871" style="
+    background:#22c55e;
+    padding:10px 14px;
+    border-radius:10px;
+    font-weight:800;
+    color:black;
+    text-decoration:none;">
+    Call Now
+  </a>
 
 </header>
 
 <!-- HERO -->
 <div class="hero">
   <h1>Fast Cuts. <span>Clean Finish.</span></h1>
-  <p>Premium local lawn care in West Bend. Reliable mowing and cleanup services.</p>
+  <p>Reliable local lawn care. Mowing and cleanup services done right the first time.</p>
 </div>
 
 <!-- PRICE ESTIMATOR -->
@@ -222,7 +223,7 @@ footer {
   </div>
 
   <div class="note">
-    Final pricing may vary based on yard condition and grass height.
+    Pricing varies based on yard condition and grass height.
   </div>
 
 </div>
@@ -234,17 +235,17 @@ footer {
 
   <div class="review">
     <strong>⭐️⭐️⭐️⭐️⭐️ — Jake M.</strong>
-    <p>“Super fast response and the yard looked perfect. Highly recommend.”</p>
+    <p>“Super fast and the lawn looked perfect every time.”</p>
   </div>
 
   <div class="review">
     <strong>⭐️⭐️⭐️⭐️⭐️ — Sarah L.</strong>
-    <p>“Texted in the morning, lawn was done the same day. Very reliable.”</p>
+    <p>“Texted and got service same day. Very reliable.”</p>
   </div>
 
   <div class="review">
     <strong>⭐️⭐️⭐️⭐️⭐️ — Mike R.</strong>
-    <p>“Clean cuts and easy scheduling. Great local service.”</p>
+    <p>“Clean cuts and easy scheduling. Highly recommend SwiftCut.”</p>
   </div>
 
   <!-- OPTIONAL REVIEW BUTTON -->
@@ -254,7 +255,7 @@ footer {
       Text us your feedback and we may feature it here.
     </p>
 
-    <a href="sms:2623436871?&body=Hi QuickCutz, I would like to leave a review:"
+    <a href="sms:2623436871?&body=Hi SwiftCut, I would like to leave a review:"
        style="
         display:inline-block;
         margin-top:10px;
@@ -263,8 +264,7 @@ footer {
         color:white;
         font-weight:800;
         border-radius:10px;
-        text-decoration:none;
-       ">
+        text-decoration:none;">
       💬 Leave a Review via Text
     </a>
   </div>
@@ -285,7 +285,7 @@ footer {
 </section>
 
 <footer>
-  © 2026 QuickCutz Lawn Care — Local. Fast. Reliable.
+  © 2026 SwiftCut Lawn Care — Local. Fast. Reliable.
 </footer>
 
 <script>
